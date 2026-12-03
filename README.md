@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1500&color=6366F1&center=true&vCenter=true&width=880&height=110&lines=Hi+%F0%9F%91%8B+I%27m+Rammal+Ahmed;Dynamics+365+Developer+%7C+Data+Analyst+%7C+UI%2FUX+Designer;Learning+AI+Data+Science+%26+Python+Analytics;Turning+Data+into+Intelligence%2C+One+Algorithm+at+a+Time" alt="Hi, I'm Rammal Ahmed" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1500&color=6366F1&center=true&vCenter=true&width=1000&height=110&lines=Hi+%F0%9F%91%8B+I%27m+Rammal+Ahmed;Dynamics+365+Developer+%7C+Data+Analyst;Learning+AI+Data+Science+%2B+Python+%26+Analytics;Turning+Data+into+Intelligence+and+Building+Things+That+Work" alt="Typing animation: Hi, I'm Rammal Ahmed" />
+</div>
+</div>
 </p>
 
 <p align="center">
@@ -12,10 +14,10 @@
 
 ## 👨‍💼 About Me
 
-I'm a **Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and **Graphic Illustrator**, now building data skills through an **AI data science course** and **Python analytics**.
+I'm a **Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and **Graphic Illustrator**, Now building Data Skills through an **AI Data Science Course** & **Python analytics**
 
 - 💼 **Role:** Microsoft Dynamics 365 Developer | Data Analyst | UI/UX Designer | Graphic Illustrator
-- 📚 **Currently learning:** AI Data Science, Data Analytics with Python
+- 📚 **Currently learning:** AI & Data Science, Data Analytics with Python
 - 🏗️ **Latest projects:** Python CLI systems (Account Opening, Airport Check-in, Bank Loan Eligibility, Smart Bus Booking)
 - 📬 **Reach me:** [rammalahmed555@gmail.com](mailto:rammalahmed555@gmail.com)
 
@@ -143,7 +145,7 @@ I'm passionate about leveraging AI and Machine Learning to solve real-world prob
 
 ---
 
-## 📞 Connect With Me
+## 🤝 Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rammal-ahmed-58184b325"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
