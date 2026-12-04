@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1500&color=6366F1&center=true&vCenter=true&width=1000&height=110&lines=Hi+%F0%9F%91%8B+I%27m+Rammal+Ahmed;Microsoft+Dynamics+365+Developer+%7C+Data+Analyst;Learning+AI+Data+Science+%2B+Python+%26+Analytics;Turning+Data+into+Intelligence+and+Building+Things+That+Work" alt="Typing animation: Hi, I'm Rammal Ahmed" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1500&color=6366F1&center=true&vCenter=true&width=1000&height=110&lines=Hi+%F0%9F%91%8B+I%27m+Rammal+Ahmed;Microsoft+Dynamics+365+Developer+%7C+Data+Analyst;AI+%26+Data+Science+and+Python+%26+Analytics;Turning+Data+into+Intelligence+and+Building+Things+That+Work" alt="Typing animation: Hi, I'm Rammal Ahmed" />
 </div>
 </div>
 </p>
@@ -14,7 +14,7 @@
 
 ## 👨‍💼 About Me
 
-I'm a **Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and **Graphic Illustrator**, Now building Data Skills through an **AI Data Science Course** & **Python analytics**
+I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and **Graphic Illustrator**, Now building Data Skills through an **AI Data Science Course** & **Python analytics**
 
 - 💼 **Role:** Microsoft Dynamics 365 Developer | Data Analyst | UI/UX Designer | Graphic Illustrator
 - 📚 **Currently learning:** AI & Data Science, Data Analytics with Python
