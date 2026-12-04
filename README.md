@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1500&color=6366F1&center=true&vCenter=true&width=1000&height=110&lines=Hi+%F0%9F%91%8B+I%27m+Rammal+Ahmed;Dynamics+365+Developer+%7C+Data+Analyst;Learning+AI+Data+Science+%2B+Python+%26+Analytics;Turning+Data+into+Intelligence+and+Building+Things+That+Work" alt="Typing animation: Hi, I'm Rammal Ahmed" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1500&color=6366F1&center=true&vCenter=true&width=1000&height=110&lines=Hi+%F0%9F%91%8B+I%27m+Rammal+Ahmed;Microsoft+Dynamics+365+Developer+%7C+Data+Analyst;Learning+AI+Data+Science+%2B+Python+%26+Analytics;Turning+Data+into+Intelligence+and+Building+Things+That+Work" alt="Typing animation: Hi, I'm Rammal Ahmed" />
 </div>
 </div>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Rammal-Ahmed&label=Profile+Views&color=6366f1&style=flat-square&abbreviated=true" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Rammal-Ahmed&label=Visitors&color=6366f1&style=flat-square&abbreviated=true" alt="Profile Views" />
   <a href="https://github.com/Rammal-Ahmed?tab=followers"><img src="https://img.shields.io/github/followers/Rammal-Ahmed?label=Followers&style=flat-square&color=6366f1" alt="Followers" /></a>
   <a href="https://www.linkedin.com/in/rammal-ahmed-58184b325"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square" alt="LinkedIn" /></a>
 </p>
