@@ -25,7 +25,7 @@ I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and *
 
 ---
 
-## 🐍 Snake Game
+
 
 <p align="center">
   <picture>
@@ -33,10 +33,6 @@ I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and *
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rammal-Ahmed/Rammal-Ahmed/output/github-contribution-grid-snake.svg" />
     <img alt="Snake game on my contribution grid" src="https://raw.githubusercontent.com/Rammal-Ahmed/Rammal-Ahmed/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Rammal-Ahmed/Rammal-Ahmed/main/snake-progress.svg" alt="Snake game progress" width="100%" />
 </p>
 
 ---
@@ -175,18 +171,12 @@ I'm passionate about leveraging AI and Machine Learning to solve real-world prob
 
 ---
 
-## 👾 Pac-Man Game
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rammal-Ahmed/Rammal-Ahmed/pacman-output/pacman-contribution-graph-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rammal-Ahmed/Rammal-Ahmed/pacman-output/pacman-contribution-graph.svg" />
     <img alt="Pac-Man game on my contribution grid" src="https://raw.githubusercontent.com/Rammal-Ahmed/Rammal-Ahmed/pacman-output/pacman-contribution-graph.svg" width="100%" />
   </picture>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Rammal-Ahmed/Rammal-Ahmed/main/pacman-progress.svg" alt="Pac-Man game progress" width="100%" />
 </p>
 
 ---
