@@ -1,13 +1,15 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1500&color=6366F1&center=true&vCenter=true&width=1000&height=110&lines=Hi+%F0%9F%91%8B+I%27m+Rammal+Ahmed;Microsoft+Dynamics+365+Developer+%7C+Data+Analyst;AI+%26+Data+Science+and+Python+%26+Analytics;Turning+Data+into+Intelligence+and+Building+Things+That+Work" alt="Typing animation: Hi, I'm Rammal Ahmed" />
-</div>
-</div>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Welcome%20to%20my%20Profile!&fontSize=64&fontAlignY=40&fontColor=ffffff" alt="Welcome to my Profile!" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Rammal-Ahmed&label=Visitors&color=6366f1&style=flat-square&abbreviated=true" alt="Profile Views" />
-  <a href="https://github.com/Rammal-Ahmed?tab=followers"><img src="https://img.shields.io/github/followers/Rammal-Ahmed?label=Followers&style=flat-square&color=6366f1" alt="Followers" /></a>
-  <a href="https://www.linkedin.com/in/rammal-ahmed-58184b325"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1500&color=6366F1&center=true&vCenter=true&width=980&height=110&lines=Hi+%F0%9F%91%8B+I%27m+Rammal+Ahmed;Microsoft+Dynamics+365+Developer+%7C+Data+Analyst;AI+%26+Data+Science+and+Python+%26+Analytics;Turning+Data+into+Intelligence+and+Building+Things+That+Work" alt="Typing animation: Hi, I'm Rammal Ahmed" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Rammal-Ahmed&label=Visitors&color=0e75b6&style=flat&abbreviated=true" alt="Profile Views" />
+  <a href="https://github.com/Rammal-Ahmed?tab=followers"><img src="https://img.shields.io/github/followers/Rammal-Ahmed?label=Followers&style=social" alt="Followers" /></a>
+  <a href="https://www.linkedin.com/in/rammal-ahmed-58184b325"><img src="https://img.shields.io/badge/LinkedIn-Connect-0e75b6?style=flat" alt="LinkedIn" /></a>
 </p>
 
 ---
@@ -20,6 +22,22 @@ I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and *
 - 📚 **Currently learning:** AI & Data Science, Data Analytics with Python
 - 🏗️ **Latest projects:** Python CLI systems (Account Opening, Airport Check-in, Bank Loan Eligibility, Smart Bus Booking)
 - 📬 **Reach me:** [rammalahmed555@gmail.com](mailto:rammalahmed555@gmail.com)
+
+---
+
+## 🐍 Snake Game
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rammal-Ahmed/Rammal-Ahmed/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rammal-Ahmed/Rammal-Ahmed/output/github-contribution-grid-snake.svg" />
+    <img alt="Snake game on my contribution grid" src="https://raw.githubusercontent.com/Rammal-Ahmed/Rammal-Ahmed/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Rammal-Ahmed/Rammal-Ahmed/main/snake-progress.svg" alt="Snake game progress" width="100%" />
+</p>
 
 ---
 
@@ -88,7 +106,7 @@ I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and *
 
 ---
 
-## 🚀 Featured Projects
+<h2>🚀 Featured Projects <img align="right" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="28" alt="Python" /></h2>
 
 ### 🚌 Smart Bus Ticket Booking System
 
@@ -145,6 +163,34 @@ I'm passionate about leveraging AI and Machine Learning to solve real-world prob
 
 ---
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Rammal-Ahmed&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/2ea043/Rammal-Ahmed" alt="GitHub contribution graph" width="100%" />
+</p>
+
+---
+
+## 👾 Pac-Man Game
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rammal-Ahmed/Rammal-Ahmed/pacman-output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rammal-Ahmed/Rammal-Ahmed/pacman-output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man game on my contribution grid" src="https://raw.githubusercontent.com/Rammal-Ahmed/Rammal-Ahmed/pacman-output/pacman-contribution-graph.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Rammal-Ahmed/Rammal-Ahmed/main/pacman-progress.svg" alt="Pac-Man game progress" width="100%" />
+</p>
+
+---
+
 ## 🤝 Connect With Me
 
 <p align="center">
@@ -155,13 +201,13 @@ I'm passionate about leveraging AI and Machine Learning to solve real-world prob
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-2ea44f?style=flat-square" alt="Open to Work" />
-  <img src="https://img.shields.io/badge/Focus-AI%2FML%20%26%20Data%20Science-6366f1?style=flat-square" alt="Focus: AI/ML & Data Science" />
-  <img src="https://img.shields.io/badge/Learning-Python%20Analytics-8b5cf6?style=flat-square" alt="Learning: Python Analytics" />
+  <img src="https://img.shields.io/badge/status-open%20to%20work-3fb618?style=flat" alt="Open to Work" />
+  <img src="https://img.shields.io/badge/focus-AI%2FML%20%26%20Data%20Science-e0218a?style=flat" alt="Focus: AI/ML & Data Science" />
+  <img src="https://img.shields.io/badge/learning-Python%20Analytics-0e75b6?style=flat" alt="Learning: Python Analytics" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&text=Thanks%20for%20Visiting!&fontSize=25&fontAlignY=65&desc=Let's%20Connect%20and%20Build%20Something%20Amazing!&descSize=15&descAlignY=85" alt="Thanks for Visiting" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=footer&text=Thanks%20for%20Visiting!&fontSize=60&fontAlignY=62&fontColor=ffffff&desc=Let%27s%20Connect%20and%20Build%20Something%20Amazing!&descSize=28&descAlignY=82" alt="Thanks for Visiting! Let's Connect and Build Something Amazing!" />
 </p>
 
 <p align="center">💼 Open to Work | 🚀 Ready to Contribute | 🎯 Focused on AI/ML</p>
