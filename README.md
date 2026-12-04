@@ -106,7 +106,7 @@ I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and *
 
 ---
 
-<h2>🚀 Featured Projects <img align="right" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="28" alt="Python" /></h2>
+<h1>🚀 Featured Projects <img align="right" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" /></h1>
 
 ### 🚌 Smart Bus Ticket Booking System
 
