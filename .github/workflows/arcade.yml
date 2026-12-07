@@ -1,10 +1,24 @@
+name: Generate Snake & Pac-Man
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */12 * * *"
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
       - name: Generate snake
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            snake/github-contribution-grid-snake.svg?color_snake=#6366f1
-            snake/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#6366f1&color_dots=#e6edf3,#b6c2cf,#8b98a6,#5b6877,#2f3a46
+            snake/github-contribution-grid-snake.svg?color_snake=#8dbdff
+            snake/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#8dbdff&color_dots=#e6edf3,#b6c2cf,#8b98a6,#5b6877,#2f3a46
 
       - name: Remove bottom progress bar
         run: |
@@ -35,8 +49,3 @@
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-        on:
-        workflow_dispatch:
-        schedule:
-            - cron: "0 */12 * * *"
