@@ -37,7 +37,7 @@ I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and *
 
 ## 🛠️ Tech Stack & Tools
 
-> From design and business platforms to data analysis and machine learning, these are the tools behind my work.
+> From design and business platforms to data analysis and machine learning, these are the tools behind my work
 
 ### 💻 Languages
 
@@ -144,7 +144,7 @@ I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and *
 
 > *"Turning Data into Intelligence, One Algorithm at a Time"*
 
-I'm passionate about leveraging AI and Machine Learning to solve real-world problems. From building intelligent recommendation systems to uncovering insights through data analysis, I believe in technology's power to create meaningful impact.
+I'm passionate about leveraging AI and Machine Learning to solve real-world problems. From building intelligent recommendation systems to uncovering insights through data analysis, I believe in technology's power to create meaningful impact
 
 ---
 
