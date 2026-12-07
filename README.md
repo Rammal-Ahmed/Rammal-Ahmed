@@ -12,8 +12,6 @@
   <a href="https://www.linkedin.com/in/rammal-ahmed-58184b325"><img src="https://img.shields.io/badge/LinkedIn-Connect-0e75b6?style=flat" alt="LinkedIn" /></a>
 </p>
 
----
-
 ## 👨‍💼 About Me
 
 I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and **Graphic Illustrator**, Now building Data Skills through an **AI Data Science Course** & **Python analytics**
@@ -33,7 +31,6 @@ I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and *
   </picture>
 </p>
 
----
 
 ## 🛠️ Tech Stack & Tools
 
@@ -98,7 +95,7 @@ I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and *
   </tr>
 </table>
 
----
+
 
 <h1>🚀 Featured Projects <img align="right" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" /></h1>
 
@@ -138,7 +135,6 @@ I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and *
 
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Rammal-Ahmed/Airport-Check-in-Travel-Verification-System)
 
----
 
 ## 💡 What Drives Me
 
@@ -146,7 +142,6 @@ I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and *
 
 I'm passionate about leveraging AI and Machine Learning to solve real-world problems. From building intelligent recommendation systems to uncovering insights through data analysis, I believe in technology's power to create meaningful impact
 
----
 
 ## 🎯 Current Focus
 
@@ -155,7 +150,7 @@ I'm passionate about leveraging AI and Machine Learning to solve real-world prob
 - 🚀 Building production-ready ML applications
 - 🤝 Contributing to open-source AI projects
 
----
+
 
 ## 📊 GitHub Stats
 
@@ -167,7 +162,6 @@ I'm passionate about leveraging AI and Machine Learning to solve real-world prob
   <img src="https://ghchart.rshah.org/2ea043/Rammal-Ahmed" alt="GitHub contribution graph" width="100%" />
 </p>
 
----
 
 <p align="center">
   <picture>
@@ -186,10 +180,9 @@ I'm passionate about leveraging AI and Machine Learning to solve real-world prob
   </picture>
 </p>
 
----
+
 
 ## 🤝 Connect With Me
-
 <p align="center">
   <a href="https://www.linkedin.com/in/rammal-ahmed-58184b325"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/rammal_here"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
