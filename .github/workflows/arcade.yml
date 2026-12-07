@@ -35,3 +35,8 @@
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+        on:
+        workflow_dispatch:
+        schedule:
+            - cron: "0 */12 * * *"
