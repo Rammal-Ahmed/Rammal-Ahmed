@@ -142,7 +142,7 @@ I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and *
 
 ## 💡 What Drives Me
 
-> *"Turning Data into Intelligence, One Algorithm at a Time"*
+<h3 align="center"><i>“Mᴀᴋᴇ ɪᴛ ᴡᴏʀᴋ, ᴍᴀᴋᴇ ɪᴛ ᴄʟᴇᴀʀ, ᴛʜᴇɴ ᴍᴀᴋᴇ ɪᴛ ʙᴇᴛᴛᴇʀ”</i></h3>
 
 I'm passionate about leveraging AI and Machine Learning to solve real-world problems. From building intelligent recommendation systems to uncovering insights through data analysis, I believe in technology's power to create meaningful impact
 
