@@ -220,8 +220,8 @@ flowchart TD
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://gh-readme-profile.vercel.app/api?username=Rammal-Ahmed&theme=tokyonight&bg_color=00000000&title_color=8dbdff&text_color=C9D1D9&icon_color=8dbdff&username_color=8dbdff&hide_border=true" height="200" alt="Rammal Ahmed's GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=Rammal-Ahmed&theme=tokyonight&hide_border=true" height="200" alt="GitHub Streak" />
+  <img src="https://gh-readme-profile.vercel.app/api?username=Rammal-Ahmed&theme=tokyonight&bg_color=00000000&title_color=8dbdff&text_color=C9D1D9&icon_color=8dbdff&username_color=8dbdff&hide_border=true" height="190" alt="Rammal Ahmed's GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=Rammal-Ahmed&theme=tokyonight&hide_border=true" height="190" alt="GitHub Streak" />
 </p>
 
 
