@@ -137,7 +137,6 @@ I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and *
 
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Rammal-Ahmed/Airport-Check-in-Travel-Verification-System)
 
----
 
 ## 🔭 Things I'm Building & Exploring
 
@@ -169,7 +168,7 @@ I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and *
   </tr>
 </table>
 
----
+
 
 ## 💡 What Drives Me
 
@@ -186,19 +185,18 @@ I'm passionate about leveraging AI and Machine Learning to solve real-world prob
 - 🤝 Contributing to open-source AI projects
 
 
----
 
 ## 🧠 Machine Learning Roadmap
 
 ```mermaid
 %%{init: {"flowchart": {"curve": "step"}}}%%
 flowchart TD
-    ML["machine-learning"]
+    ML["Machine Learning"]
     D["Data"]
     A["Algorithms"]
-    S["Statistical-Models"]
-    F["Feature-Engineering"]
-    E["Evaluation-Metrics"]
+    S["Statistical Models"]
+    F["Feature Engineering"]
+    E["Evaluation Metrics"]
     P["Deployment"]
 
     ML e1@--> D
