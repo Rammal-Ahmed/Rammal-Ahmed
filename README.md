@@ -16,7 +16,9 @@
 
 I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and **Graphic Illustrator**, Now building Data Skills through an **AI Data Science Course** & **Python analytics**
 
-- 💼 **Role:** Microsoft Dynamics 365 Developer | Data Analyst | UI/UX Designer | Graphic Illustrator
+<img align="right" src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="155" alt="Coding animation" />
+
+- 💼 **Skills:** Microsoft Dynamics 365 Developer | Data Analyst | UI/UX Designer | Graphic Illustrator
 - 📚 **Currently learning:** AI & Data Science, Data Analytics with Python
 - 🏗️ **Latest projects:** Python CLI systems (Account Opening, Airport Check-in, Bank Loan Eligibility, Smart Bus Booking)
 - 📬 **Reach me:** [rammalahmed555@gmail.com](mailto:rammalahmed555@gmail.com)
@@ -135,6 +137,39 @@ I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and *
 
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Rammal-Ahmed/Airport-Check-in-Travel-Verification-System)
 
+---
+
+## 🔭 Things I'm Building & Exploring
+
+<table>
+  <tr>
+    <td align="center" valign="middle" width="33%" height="80">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="64" height="64" alt="Python" />
+    </td>
+    <td align="center" valign="middle" width="33%" height="80">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="56" height="56" alt="VS Code" />
+    </td>
+    <td align="center" valign="middle" width="33%" height="80">
+      <img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos/logos/microsoft-power-bi.svg" width="56" height="56" alt="Power BI" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <b>Python Tools & Systems</b><br /><br />
+      Command-line applications built around everyday processes like billing, bookings, check-ins and validation
+    </td>
+    <td align="center" valign="top">
+      <b>Data Analytics & AI</b><br /><br />
+      Learning data analytics with Python and exploring AI and machine learning through my data science course
+    </td>
+    <td align="center" valign="top">
+      <b>Power BI & Dynamics 365</b><br /><br />
+      Building business applications with Microsoft Dynamics 365 and exploring Power BI to turn business data into clear reports
+    </td>
+  </tr>
+</table>
+
+---
 
 ## 💡 What Drives Me
 
@@ -155,11 +190,8 @@ I'm passionate about leveraging AI and Machine Learning to solve real-world prob
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Rammal-Ahmed&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/2ea043/Rammal-Ahmed" alt="GitHub contribution graph" width="100%" />
+  <img src="https://gh-readme-profile.vercel.app/api?username=Rammal-Ahmed&theme=tokyonight&bg_color=00000000&title_color=8dbdff&text_color=C9D1D9&icon_color=8dbdff&username_color=8dbdff&hide_border=true" height="230" alt="Rammal Ahmed's GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=Rammal-Ahmed&theme=tokyonight&hide_border=true" height="230" alt="GitHub Streak" />
 </p>
 
 
