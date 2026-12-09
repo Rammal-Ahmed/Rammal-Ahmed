@@ -191,7 +191,7 @@ I'm passionate about leveraging AI and Machine Learning to solve real-world prob
 
 ```mermaid
 flowchart TD
-    ML["&nbsp;&nbsp;🧠 Machine Learning&nbsp;&nbsp;"]:::root
+    ML["&nbsp;&nbsp;🧠 M L&nbsp;&nbsp;"]:::root
     D["&nbsp;&nbsp;Data&nbsp;&nbsp;"]:::node
     A["&nbsp;&nbsp;Algorithms&nbsp;&nbsp;"]:::node
     S["&nbsp;&nbsp;Statistical Models&nbsp;&nbsp;"]:::node
