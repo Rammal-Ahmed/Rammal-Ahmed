@@ -185,32 +185,6 @@ I'm passionate about leveraging AI and Machine Learning to solve real-world prob
 - 🤝 Contributing to open-source AI projects
 
 
-
-# 🧠 Machine Learning Roadmap
-
-
-```mermaid
-flowchart TD
-    ML["&nbsp;&nbsp;🧠  ML&nbsp;&nbsp;"]:::root
-    D["&nbsp;&nbsp;Data&nbsp;&nbsp;"]:::node
-    A["&nbsp;&nbsp;Algorithms&nbsp;&nbsp;"]:::node
-    S["&nbsp;&nbsp;Statistical Models&nbsp;&nbsp;"]:::node
-    F["&nbsp;&nbsp;Feature Engineering&nbsp;&nbsp;"]:::node
-    E["&nbsp;&nbsp;Evaluation Metrics&nbsp;&nbsp;"]:::node
-    P["&nbsp;&nbsp;Deployment&nbsp;&nbsp;"]:::node
-
-    ML --> D
-    ML --> A
-    ML --> S
-    ML --> F
-    ML --> E
-    ML --> P
-
-    classDef root fill:#7c3aed,stroke:#fff,color:#fff,stroke-width:2px,font-weight:normal
-    classDef node font-weight:normal
-```
-
-
 ## 📊 GitHub Stats
 
 <p align="center">
