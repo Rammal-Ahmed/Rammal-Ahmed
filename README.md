@@ -186,12 +186,12 @@ I'm passionate about leveraging AI and Machine Learning to solve real-world prob
 
 
 
-## 🧠 Machine Learning Roadmap
+# 🧠 Machine Learning Roadmap
+
 
 ```mermaid
-%%{init: {"flowchart": {"curve": "step"}}}%%
 flowchart TD
-    ML["Machine Learning"]
+    ML["🧠 Machine Learning"]:::root
     D["Data"]
     A["Algorithms"]
     S["Statistical Models"]
@@ -199,21 +199,15 @@ flowchart TD
     E["Evaluation Metrics"]
     P["Deployment"]
 
-    ML e1@--> D
-    ML e2@--> A
-    ML e3@--> S
-    ML e4@--> F
-    ML e5@--> E
-    ML e6@--> P
+    ML --> D
+    ML --> A
+    ML --> S
+    ML --> F
+    ML --> E
+    ML --> P
 
-    e1@{ animate: true }
-    e2@{ animate: true }
-    e3@{ animate: true }
-    e4@{ animate: true }
-    e5@{ animate: true }
-    e6@{ animate: true }
+    classDef root fill:#7c3aed,stroke:#fff,color:#fff,stroke-width:2px
 ```
-
 
 ## 📊 GitHub Stats
 
