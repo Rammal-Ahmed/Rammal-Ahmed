@@ -191,13 +191,13 @@ I'm passionate about leveraging AI and Machine Learning to solve real-world prob
 
 ```mermaid
 flowchart TD
-    ML["🧠 Machine Learning"]:::root
-    D["Data"]
-    A["Algorithms"]
-    S["Statistical Models"]
-    F["Feature Engineering"]
-    E["Evaluation Metrics"]
-    P["Deployment"]
+    ML["&nbsp;&nbsp;🧠 Machine Learning&nbsp;&nbsp;"]:::root
+    D["&nbsp;&nbsp;Data&nbsp;&nbsp;"]:::node
+    A["&nbsp;&nbsp;Algorithms&nbsp;&nbsp;"]:::node
+    S["&nbsp;&nbsp;Statistical Models&nbsp;&nbsp;"]:::node
+    F["&nbsp;&nbsp;Feature Engineering&nbsp;&nbsp;"]:::node
+    E["&nbsp;&nbsp;Evaluation Metrics&nbsp;&nbsp;"]:::node
+    P["&nbsp;&nbsp;Deployment&nbsp;&nbsp;"]:::node
 
     ML --> D
     ML --> A
@@ -206,8 +206,10 @@ flowchart TD
     ML --> E
     ML --> P
 
-    classDef root fill:#7c3aed,stroke:#fff,color:#fff,stroke-width:2px
+    classDef root fill:#7c3aed,stroke:#fff,color:#fff,stroke-width:2px,font-weight:normal
+    classDef node font-weight:normal
 ```
+
 
 ## 📊 GitHub Stats
 
