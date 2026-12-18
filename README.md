@@ -101,6 +101,20 @@ I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and *
 
 <h1>🚀 Featured Projects <img align="right" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" /></h1>
 
+### 🛒 Core Market Receipt System
+
+> Automated supermarket billing with smart discounts
+
+- **Quantity-based discounts** and **card payment offers**
+- **Shipping calculation** with automated customer receipt generation
+- Flow: Items → Discount → Card Offer → Shipping → Receipt
+
+**Stack:** `Python` `CLI` `Git` `GitHub`
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Rammal-Ahmed/Core-Market-Receipt-System)
+
+<br />
+
 ### 🚌 Smart Bus Ticket Booking System
 
 > Route booking and reservation system
@@ -113,17 +127,21 @@ I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and *
 
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Rammal-Ahmed/Bus-Reservations-System-Hackathon-Assignment)
 
-### 🛒 Core Market Receipt System
+<br />
 
-> Automated supermarket billing with smart discounts
+### 🏦 Bank Account Opening & Loan Eligibility System
 
-- **Quantity-based discounts** and **card payment offers**
-- **Shipping calculation** with automated customer receipt generation
-- Flow: Items → Discount → Card Offer → Shipping → Receipt
+> Customer onboarding and loan decision in one flow
+
+- Python CLI application that **registers a customer**, verifies the profile and decides **loan eligibility**
+- Checks **age, employment, income, balance and credit score**, with a final result of **Approved**, **Manual Review** or **Not Eligible**
+- Flow: Age → Verification → Loan Assessment → Decision
 
 **Stack:** `Python` `CLI` `Git` `GitHub`
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Rammal-Ahmed/Core-Market-Receipt-System)
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Rammal-Ahmed/Bank-Account-Opening-Loan-Eligibility-System)
+
+<br />
 
 ### ✈️ Airport Check-in System
 
