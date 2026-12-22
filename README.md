@@ -89,7 +89,7 @@ I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and *
   </tr>
 </table>
 
-### 🏢 Enterprise & CRM Platforms
+### 🏢 Dynamics Platforms (CRM & ERP)
 
 <table>
   <tr>
