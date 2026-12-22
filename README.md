@@ -192,8 +192,7 @@ I'm a **MS Dynamics 365 Developer**, **Data Analyst**, **UI/UX Designer**, and *
 
 <h3 align="center"><i>“Mᴀᴋᴇ ɪᴛ ᴡᴏʀᴋ, ᴍᴀᴋᴇ ɪᴛ ᴄʟᴇᴀʀ, ᴛʜᴇɴ ᴍᴀᴋᴇ ɪᴛ ʙᴇᴛᴛᴇʀ”</i></h3>
 
-<p align="center"><i>AI & Machine Learning Enthusiast building intelligent recommendation systems and 
-  <p align="center"><i>turning data into actionable insights for real-world impact</i></p>
+<p align="center"><i>Building intelligent recommendation systems & turning data actionable insights for real-world impact</i></p>
 
 
 ## 🎯 Current Focus
